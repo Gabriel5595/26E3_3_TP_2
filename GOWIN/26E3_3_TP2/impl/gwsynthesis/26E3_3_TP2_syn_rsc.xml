@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Module name="top" T_Register="140(0)" T_Alu="99(0)" T_Lut="96(0)" T_MULTADDALU18X18="1(0)" T_Ssram="1(0)">
+ <SubModule name="u_pll"/>
+ <SubModule name="u_nucleo" Register="5" Lut="1" T_Register="140(5)" T_Alu="99(0)" T_Lut="96(1)" T_MULTADDALU18X18="1(0)" T_Ssram="1(0)">
+  <SubModule name="u_debounce_reset" Register="18" Alu="15" Lut="8" T_Register="18(18)" T_Alu="15(15)" T_Lut="8(8)"/>
+  <SubModule name="gerador_debounce[0].u_debounce_botao" Register="18" Alu="15" Lut="7" T_Register="18(18)" T_Alu="15(15)" T_Lut="7(7)"/>
+  <SubModule name="gerador_debounce[1].u_debounce_botao" Register="18" Alu="15" Lut="7" T_Register="18(18)" T_Alu="15(15)" T_Lut="7(7)"/>
+  <SubModule name="gerador_debounce[2].u_debounce_botao" Register="18" Alu="15" Lut="7" T_Register="18(18)" T_Alu="15(15)" T_Lut="7(7)"/>
+  <SubModule name="gerador_debounce[3].u_debounce_botao" Register="18" Alu="15" Lut="7" T_Register="18(18)" T_Alu="15(15)" T_Lut="7(7)"/>
+  <SubModule name="u_fsm" Register="17" Lut="34" T_Register="17(17)" T_Lut="34(34)"/>
+  <SubModule name="u_contador" Register="26" Alu="24" Lut="12" T_Register="26(26)" T_Alu="24(24)" T_Lut="12(12)"/>
+  <SubModule name="u_saida_leds" Lut="9" T_Lut="9(9)"/>
+  <SubModule name="u_display_status" Lut="4" T_Lut="4(4)"/>
+  <SubModule name="u_bram" Register="2" Ssram="1" T_Register="2(2)" T_Ssram="1(1)"/>
+  <SubModule name="u_dsp_mac" MULTADDALU18X18="1" T_MULTADDALU18X18="1(1)"/>
+ </SubModule>
+</Module>

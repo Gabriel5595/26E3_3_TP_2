@@ -1,0 +1,53 @@
+{
+ "Device" : "GW1NR-9C",
+ "Files" : [
+  {
+   "Path" : "C:/Users/gribe/OneDrive/Documentos/Verilog/26E3_3_TP2/src/top.v",
+   "Type" : "verilog"
+  },
+  {
+   "Path" : "C:/Users/gribe/OneDrive/Documentos/Verilog/26E3_3_TP2/src/nucleo_sistema.v",
+   "Type" : "verilog"
+  },
+  {
+   "Path" : "C:/Users/gribe/OneDrive/Documentos/Verilog/26E3_3_TP2/src/debounce.v",
+   "Type" : "verilog"
+  },
+  {
+   "Path" : "C:/Users/gribe/OneDrive/Documentos/Verilog/26E3_3_TP2/src/contador_tempo.v",
+   "Type" : "verilog"
+  },
+  {
+   "Path" : "C:/Users/gribe/OneDrive/Documentos/Verilog/26E3_3_TP2/src/saida_leds.v",
+   "Type" : "verilog"
+  },
+  {
+   "Path" : "C:/Users/gribe/OneDrive/Documentos/Verilog/26E3_3_TP2/src/display_status.v",
+   "Type" : "verilog"
+  },
+  {
+   "Path" : "C:/Users/gribe/OneDrive/Documentos/Verilog/26E3_3_TP2/src/bram_sequencia.v.v",
+   "Type" : "verilog"
+  },
+  {
+   "Path" : "C:/Users/gribe/OneDrive/Documentos/Verilog/26E3_3_TP2/src/dsp_mac.v",
+   "Type" : "verilog"
+  },
+  {
+   "Path" : "C:/Users/gribe/OneDrive/Documentos/Verilog/26E3_3_TP2/src/gowin_rpll/gowin_rpll.v",
+   "Type" : "verilog"
+  },
+  {
+   "Path" : "C:/Users/gribe/OneDrive/Documentos/Verilog/26E3_3_TP2/src/fsm.v",
+   "Type" : "verilog"
+  }
+ ],
+ "IncludePath" : [
+
+ ],
+ "LoopLimit" : 2000,
+ "ResultFile" : "C:/Users/gribe/OneDrive/Documentos/Verilog/26E3_3_TP2/impl/temp/rtl_parser.result",
+ "Top" : "top",
+ "VerilogStd" : "verilog_2001",
+ "VhdlStd" : "vhdl_93"
+}

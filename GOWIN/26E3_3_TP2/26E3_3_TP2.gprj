@@ -1,0 +1,20 @@
+<?xml version="1" encoding="UTF-8"?>
+<!DOCTYPE gowin-fpga-project>
+<Project>
+    <Template>FPGA</Template>
+    <Version>5</Version>
+    <Device name="GW1NR-9C" pn="GW1NR-LV9QN88PC6/I5">gw1nr9c-004</Device>
+    <FileList>
+        <File path="src/bram_sequencia.v.v" type="file.verilog" enable="1"/>
+        <File path="src/contador_tempo.v" type="file.verilog" enable="1"/>
+        <File path="src/debounce.v" type="file.verilog" enable="1"/>
+        <File path="src/display_status.v" type="file.verilog" enable="1"/>
+        <File path="src/dsp_mac.v" type="file.verilog" enable="1"/>
+        <File path="src/fsm.v" type="file.verilog" enable="1"/>
+        <File path="src/gowin_rpll/gowin_rpll.v" type="file.verilog" enable="1"/>
+        <File path="src/nucleo_sistema.v" type="file.verilog" enable="1"/>
+        <File path="src/saida_leds.v" type="file.verilog" enable="1"/>
+        <File path="src/top.v" type="file.verilog" enable="1"/>
+        <File path="src/26E3_3_TP2.cst" type="file.cst" enable="1"/>
+    </FileList>
+</Project>

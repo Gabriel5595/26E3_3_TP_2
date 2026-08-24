@@ -1,0 +1,118 @@
+[
+ {
+  "InstFile" : "C:/Users/gribe/OneDrive/Documentos/Verilog/26E3_3_TP2/src/top.v",
+  "InstLine" : 1,
+  "InstName" : "top",
+  "ModuleFile" : "C:/Users/gribe/OneDrive/Documentos/Verilog/26E3_3_TP2/src/top.v",
+  "ModuleLine" : 1,
+  "ModuleName" : "top",
+  "SubInsts" : [
+   {
+    "InstFile" : "C:/Users/gribe/OneDrive/Documentos/Verilog/26E3_3_TP2/src/top.v",
+    "InstLine" : 16,
+    "InstName" : "u_pll",
+    "ModuleFile" : "C:/Users/gribe/OneDrive/Documentos/Verilog/26E3_3_TP2/src/gowin_rpll/gowin_rpll.v",
+    "ModuleLine" : 10,
+    "ModuleName" : "Gowin_rPLL"
+   },
+   {
+    "InstFile" : "C:/Users/gribe/OneDrive/Documentos/Verilog/26E3_3_TP2/src/top.v",
+    "InstLine" : 29,
+    "InstName" : "u_nucleo",
+    "ModuleFile" : "C:/Users/gribe/OneDrive/Documentos/Verilog/26E3_3_TP2/src/nucleo_sistema.v",
+    "ModuleLine" : 1,
+    "ModuleName" : "nucleo_sistema",
+    "SubInsts" : [
+     {
+      "InstFile" : "C:/Users/gribe/OneDrive/Documentos/Verilog/26E3_3_TP2/src/nucleo_sistema.v",
+      "InstLine" : 16,
+      "InstName" : "u_debounce_reset",
+      "ModuleFile" : "C:/Users/gribe/OneDrive/Documentos/Verilog/26E3_3_TP2/src/debounce.v",
+      "ModuleLine" : 1,
+      "ModuleName" : "debounce"
+     },
+     {
+      "InstFile" : "C:/Users/gribe/OneDrive/Documentos/Verilog/26E3_3_TP2/src/nucleo_sistema.v",
+      "InstLine" : 25,
+      "InstName" : "gerador_debounce[0].u_debounce_botao",
+      "ModuleFile" : "C:/Users/gribe/OneDrive/Documentos/Verilog/26E3_3_TP2/src/debounce.v",
+      "ModuleLine" : 1,
+      "ModuleName" : "debounce"
+     },
+     {
+      "InstFile" : "C:/Users/gribe/OneDrive/Documentos/Verilog/26E3_3_TP2/src/nucleo_sistema.v",
+      "InstLine" : 25,
+      "InstName" : "gerador_debounce[1].u_debounce_botao",
+      "ModuleFile" : "C:/Users/gribe/OneDrive/Documentos/Verilog/26E3_3_TP2/src/debounce.v",
+      "ModuleLine" : 1,
+      "ModuleName" : "debounce"
+     },
+     {
+      "InstFile" : "C:/Users/gribe/OneDrive/Documentos/Verilog/26E3_3_TP2/src/nucleo_sistema.v",
+      "InstLine" : 25,
+      "InstName" : "gerador_debounce[2].u_debounce_botao",
+      "ModuleFile" : "C:/Users/gribe/OneDrive/Documentos/Verilog/26E3_3_TP2/src/debounce.v",
+      "ModuleLine" : 1,
+      "ModuleName" : "debounce"
+     },
+     {
+      "InstFile" : "C:/Users/gribe/OneDrive/Documentos/Verilog/26E3_3_TP2/src/nucleo_sistema.v",
+      "InstLine" : 25,
+      "InstName" : "gerador_debounce[3].u_debounce_botao",
+      "ModuleFile" : "C:/Users/gribe/OneDrive/Documentos/Verilog/26E3_3_TP2/src/debounce.v",
+      "ModuleLine" : 1,
+      "ModuleName" : "debounce"
+     },
+     {
+      "InstFile" : "C:/Users/gribe/OneDrive/Documentos/Verilog/26E3_3_TP2/src/nucleo_sistema.v",
+      "InstLine" : 64,
+      "InstName" : "u_fsm",
+      "ModuleFile" : "C:/Users/gribe/OneDrive/Documentos/Verilog/26E3_3_TP2/src/fsm.v",
+      "ModuleLine" : 1,
+      "ModuleName" : "fsm"
+     },
+     {
+      "InstFile" : "C:/Users/gribe/OneDrive/Documentos/Verilog/26E3_3_TP2/src/nucleo_sistema.v",
+      "InstLine" : 83,
+      "InstName" : "u_contador",
+      "ModuleFile" : "C:/Users/gribe/OneDrive/Documentos/Verilog/26E3_3_TP2/src/contador_tempo.v",
+      "ModuleLine" : 1,
+      "ModuleName" : "contador_tempo"
+     },
+     {
+      "InstFile" : "C:/Users/gribe/OneDrive/Documentos/Verilog/26E3_3_TP2/src/nucleo_sistema.v",
+      "InstLine" : 90,
+      "InstName" : "u_saida_leds",
+      "ModuleFile" : "C:/Users/gribe/OneDrive/Documentos/Verilog/26E3_3_TP2/src/saida_leds.v",
+      "ModuleLine" : 1,
+      "ModuleName" : "saida_leds"
+     },
+     {
+      "InstFile" : "C:/Users/gribe/OneDrive/Documentos/Verilog/26E3_3_TP2/src/nucleo_sistema.v",
+      "InstLine" : 97,
+      "InstName" : "u_display_status",
+      "ModuleFile" : "C:/Users/gribe/OneDrive/Documentos/Verilog/26E3_3_TP2/src/display_status.v",
+      "ModuleLine" : 1,
+      "ModuleName" : "display_status"
+     },
+     {
+      "InstFile" : "C:/Users/gribe/OneDrive/Documentos/Verilog/26E3_3_TP2/src/nucleo_sistema.v",
+      "InstLine" : 103,
+      "InstName" : "u_bram",
+      "ModuleFile" : "C:/Users/gribe/OneDrive/Documentos/Verilog/26E3_3_TP2/src/bram_sequencia.v.v",
+      "ModuleLine" : 1,
+      "ModuleName" : "bram_sequencia"
+     },
+     {
+      "InstFile" : "C:/Users/gribe/OneDrive/Documentos/Verilog/26E3_3_TP2/src/nucleo_sistema.v",
+      "InstLine" : 120,
+      "InstName" : "u_dsp_mac",
+      "ModuleFile" : "C:/Users/gribe/OneDrive/Documentos/Verilog/26E3_3_TP2/src/dsp_mac.v",
+      "ModuleLine" : 1,
+      "ModuleName" : "dsp_mac"
+     }
+    ]
+   }
+  ]
+ }
+]
